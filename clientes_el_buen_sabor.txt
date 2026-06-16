@@ -1,0 +1,3 @@
+DNI,Nombre,Correo
+71180700,Gael,n00471034@upn.pe
+12345678,John,john87@gmail.com
